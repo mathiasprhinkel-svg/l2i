@@ -25,6 +25,14 @@ Versuch C-01 mit einem kleinen Transformer: Laufen mehrere Anfragen gemeinsam, �
 geringfügig. Das ausgewählte Token blieb in allen verglichenen Fällen gleich. Einen Hinweis auf Informationsübertragung
 zwischen Anfragen liefert der Versuch nicht.
 
+**[Daten und Skripte zu Versuch C-01](docs/H2I-Versuch-C-01.zip)** (ZIP, 17,7 MB): Messskript, Prüfskript, Messprotokoll und
+die vollständigen Bewertungen aller 216 Läufe.
+
+<p align="center">
+  <a href="assets/H2I-ShapeAI.png"><img src="assets/H2I-ShapeAI.png" width="48%" alt="H2I Research: How do your words shape AI?"></a>
+  <a href="assets/H2I-Research.png"><img src="assets/H2I-Research.png" width="48%" alt="H2I Research: Wenn Sprache unser Denken formt und unser Denken künstliche Intelligenz erschafft, dann ist die Wahl der Sprache bereits eine Entscheidung über die Architektur der Intelligenz."></a>
+</p>
+
 ## Stand
 
 Der Fachartikel enthält eine kleine technische Messung zu Zeichen und Bytes, fünf Hypothesen und einen geplanten Versuch.
