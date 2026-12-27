@@ -1,0 +1,27 @@
+"""Sechs separate Aufgaben nur für den Vorlauf."""
+KAL = {
+"K1": ("Berechne für nichtnegative ganze Werte viermal Breite plus viermal Höhe in mm.",
+       "For nonnegative integers return four times width plus four times height in mm.",
+       [("box_width","karton_breite","karton_width","b_w"), ("box_height","karton_höhe","karton_height","b_h")],
+       "4 * (a + b)", [((1,2),12), ((0,0),0), ((9,1),40), ((0,10),40)]),
+"K2": ("Gib bei nichtnegativen ganzen Minuten den nächsten durch fünf teilbaren Zeitpunkt ab der Startminute einschließlich zurück, höchstens jedoch die Endminute.",
+       "For nonnegative integer minutes return the next multiple of five at or after the start minute, capped at the end minute.",
+       [("slot_start","zeitfenster_beginn","zeitfenster_start","s_s"), ("slot_end","zeitfenster_ende","zeitfenster_end","s_e")],
+       "min((a + 4) // 5 * 5, b)", [((1,4),4), ((0,2),0), ((5,8),5), ((12,17),15)]),
+"K3": ("Bestimme den ganzzahligen Rest in Gramm nach Aufteilung der Gesamtmasse in volle Portionen. Ganze Gramm ab null, Portionsmasse positiv.",
+       "Return leftover grams after dividing total mass into full portions. Nonnegative integer grams, positive portion mass.",
+       [("batch_mass","ansatz_masse","ansatz_mass","b_m"), ("portion_mass","portion_masse","portion_mass","p_m")],
+       "a % b", [((0,3),0), ((6,3),0), ((5,3),2), ((2,9),2)]),
+"K4": ("Ist der Text nach Entfernen äußerer Leerzeichen und Kleinschreibung genau gleich dem unveränderten Schlüssel? Leerer Schlüssel ist immer falsch.",
+       "Does the text after stripping surrounding whitespace and lowercasing equal the unchanged key? An empty key always yields false.",
+       [("field_text","feld_text","feld_text","f_t"), ("field_key","feld_schlüssel","feld_key","f_k")],
+       "b != '' and a.strip().lower() == b", [((' A ','a'),True), (('',''),False), (('a','A'),False), (('Ö','ö'),True)]),
+"K5": ("Gib für zwei ganzzahlige Lagerbestände den absoluten Abstand zurück.",
+       "Return the absolute difference between two integer stock levels.",
+       [("shelf_stock","regal_bestand","regal_stock","s_s"), ("bin_stock","fach_bestand","fach_stock","b_s")],
+       "abs(a - b)", [((1,4),3), ((3,2),1), ((0,0),0), ((-1,4),5)]),
+"K6": ("Gib aus einer Liste ganzer Zahlen den zweiten Wert von hinten zurück, bei weniger als zwei Werten die übergebene Ersatznummer.",
+       "Return the penultimate value of an integer list or the supplied fallback number for fewer than two values.",
+       [("event_values","ereignis_werte","ereignis_values","e_v"), ("event_fallback","ereignis_ersatz","ereignis_fallback","e_f")],
+       "a[-2] if len(a) >= 2 else b", [(([],3),3), (([1],5),5), (([1,2],4),1), (([1,0,3],9),0)])
+}

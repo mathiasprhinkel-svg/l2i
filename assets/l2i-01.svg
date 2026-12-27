@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="428" viewBox="0 0 960 428" role="img" aria-labelledby="titel">
+<title id="titel">L2I-01. Korrekte Erstantworten nach Aufgabensprache und Bezeichnern</title>
+<rect width="960" height="428" fill="#101d2e" rx="14"/>
+<g font-family="Segoe UI, sans-serif" fill="#edf4ff" font-size="17">
+<text x="30" y="41" font-weight="bold" font-size="24">L2I-01   /   Korrekte Erstantworten</text>
+<text x="685" y="40" fill="#65e3ce">■ Deutsch</text><text x="810" y="40" fill="#ffbd79">■ Englisch</text>
+<text x="270" y="88" font-weight="bold">Aufgabentext · je 240</text><text x="625" y="88" font-weight="bold">Bezeichner · je 96</text>
+<text x="30" y="131">Qwen2.5-Coder 0,5B</text>
+<rect x="270" y="110" width="56.88" height="12" rx="3" fill="#65e3ce"/><text x="334.88" y="122" font-size="15">39</text>
+<rect x="270" y="129" width="71.46" height="12" rx="3" fill="#ffbd79"/><text x="349.46" y="141" font-size="15">49</text>
+<rect x="625" y="110" width="61.98" height="12" rx="3" fill="#65e3ce"/><text x="694.98" y="122" font-size="15">17</text>
+<rect x="625" y="129" width="69.27" height="12" rx="3" fill="#ffbd79"/><text x="702.27" y="141" font-size="15">19</text>
+<text x="30" y="185">Qwen3.5 0,8B</text>
+<rect x="270" y="164" width="21.88" height="12" rx="3" fill="#65e3ce"/><text x="299.88" y="176" font-size="15">15</text>
+<rect x="270" y="183" width="51.04" height="12" rx="3" fill="#ffbd79"/><text x="329.04" y="195" font-size="15">35</text>
+<rect x="625" y="164" width="29.17" height="12" rx="3" fill="#65e3ce"/><text x="662.17" y="176" font-size="15">8</text>
+<rect x="625" y="183" width="58.33" height="12" rx="3" fill="#ffbd79"/><text x="691.33" y="195" font-size="15">16</text>
+<text x="30" y="239">Qwen2.5-Coder 1,5B</text>
+<rect x="270" y="218" width="94.79" height="12" rx="3" fill="#65e3ce"/><text x="372.79" y="230" font-size="15">65</text>
+<rect x="270" y="237" width="123.96" height="12" rx="3" fill="#ffbd79"/><text x="401.96" y="249" font-size="15">85</text>
+<rect x="625" y="218" width="105.73" height="12" rx="3" fill="#65e3ce"/><text x="738.73" y="230" font-size="15">29</text>
+<rect x="625" y="237" width="105.73" height="12" rx="3" fill="#ffbd79"/><text x="738.73" y="249" font-size="15">29</text>
+<text x="30" y="293">Qwen3.5 2B</text>
+<rect x="270" y="272" width="78.75" height="12" rx="3" fill="#65e3ce"/><text x="356.75" y="284" font-size="15">54</text>
+<rect x="270" y="291" width="90.42" height="12" rx="3" fill="#ffbd79"/><text x="368.42" y="303" font-size="15">62</text>
+<rect x="625" y="272" width="91.15" height="12" rx="3" fill="#65e3ce"/><text x="724.15" y="284" font-size="15">25</text>
+<rect x="625" y="291" width="91.15" height="12" rx="3" fill="#ffbd79"/><text x="724.15" y="303" font-size="15">25</text>
+<text x="30" y="347">Qwen3.5 4B</text>
+<rect x="270" y="326" width="169.17" height="12" rx="3" fill="#65e3ce"/><text x="447.16999999999996" y="338" font-size="15">116</text>
+<rect x="270" y="345" width="186.67" height="12" rx="3" fill="#ffbd79"/><text x="464.66999999999996" y="357" font-size="15">128</text>
+<rect x="625" y="326" width="182.29" height="12" rx="3" fill="#65e3ce"/><text x="815.29" y="338" font-size="15">50</text>
+<rect x="625" y="345" width="178.65" height="12" rx="3" fill="#ffbd79"/><text x="811.65" y="357" font-size="15">49</text>
+<text x="30" y="404" fill="#b3c9df" font-size="16">Balkenlänge = Trefferquote   ·   Zahlen = Treffer   ·   Explorative Reihe 1.4   /   27.12.2026</text>
+</g></svg>

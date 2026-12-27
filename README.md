@@ -17,6 +17,20 @@ L2I ergänzt dazu die Frage, welche Rolle die Sprache spielt, in der wir denken,
 
 Über sprachliche Präzision, Sonderzeichen und den Einfluss der Sprache auf menschliche und künstliche Intelligenz
 
+## L2I-01 · Erste Ergebnisse vom 27. Dezember 2026
+
+Wie oft lösen Modelle dieselbe Aufgabe beim ersten Versuch korrekt, wenn nur die Namen im Code
+oder die Sprache der Aufgabenstellung wechseln? Der [Messplan](docs/messplan.md) vergleicht
+Englisch, Deutsch, deutsche ASCII-Umschreibungen, gemischte Namen und Abkürzungen.
+
+**648 von 2.400 Erstantworten bestanden die Tests.** Bei englischem Aufgabentext gelangen 359 von 1.200 Lösungen,
+bei deutschem 289 von 1.200. Für die Sprache der Variablennamen blieb ein gemeinsamer Vorteil über alle fünf Modelle offen.
+Die Systemanweisung war englisch. Eine unabhängige menschliche Prüfung der Sprachpaare steht aus.
+
+![L2I-01 · Treffer je Modell und Sprache](assets/l2i-01.svg)
+
+[Ergebnisbericht 1.4](docs/ergebnisse-1.4.md) · [Bereinigte Messdaten](daten/1.4/) · [Versuchsmatrix](versuche/matrix.csv)
+
 ## Forschungsnotiz aus H2I
 
 **[Batching changes logits without changing token choices in a small transformer](docs/H2I-Research-Note.pdf)** (PDF, Englisch, 4 Seiten)
@@ -35,5 +49,5 @@ die vollständigen Bewertungen aller 216 Läufe.
 
 ## Stand
 
-Der Fachartikel enthält eine kleine technische Messung zu Zeichen und Bytes, fünf Hypothesen und einen geplanten Versuch.
-Dieser Versuch zum Sprachvergleich ist noch nicht durchgeführt. Ob Deutsch in bestimmten Anwendungen messbar überlegen ist, bleibt bis dahin offen.
+Die explorative Reihe untersucht kurze Python-Ausdrücke bei fünf Qwen-Modellen von 0,5 bis 4 Milliarden Parametern.
+Wie sich die Sprache auf menschliche Programmierleistung oder das Training von Modellen auswirkt, bleibt offen.
